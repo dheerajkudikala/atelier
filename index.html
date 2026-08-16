@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#12110f" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Atelier — Ambient Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://commons.wikimedia.org" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://api.open-meteo.com" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- TV setup: ?lat=37.7749&lng=-122.4194&unit=F&seconds&clock24&nomatte -->
+    <div id="app" data-mood="day" data-weather="clear" data-matte="on">
+      <div id="stage">
+        <div class="art-layer" id="layer-a" aria-hidden="true">
+          <img alt="" />
+        </div>
+        <div class="art-layer" id="layer-b" aria-hidden="true">
+          <img alt="" />
+        </div>
+        <div class="atmosphere" aria-hidden="true"></div>
+        <div class="weather-fx" aria-hidden="true">
+          <div class="fx-rain"></div>
+          <div class="fx-snow"></div>
+          <div class="fx-fog"></div>
+          <div class="fx-lightning"></div>
+        </div>
+        <div class="vignette" aria-hidden="true"></div>
+        <div class="grain" aria-hidden="true"></div>
+      </div>
+
+      <div class="matte" aria-hidden="true"></div>
+
+      <header class="hud hud-tr">
+        <div class="sim-badge" id="sim-badge" hidden></div>
+      </header>
+
+      <aside class="hud hud-bl" id="widget">
+        <time class="clock" id="clock" datetime="">9:41</time>
+        <p class="date" id="date">SUNDAY, AUG 16</p>
+        <p class="weather" id="weather">
+          <span class="weather-icon" id="weather-icon" aria-hidden="true"></span>
+          <span class="weather-line" id="weather-line">—</span>
+        </p>
+        <p class="weather-range" id="weather-range"></p>
+      </aside>
+
+      <footer class="hud hud-bc">
+        <p class="caption" id="caption"></p>
+      </footer>
+
+      <div class="boot" id="boot" aria-hidden="true">
+        <span class="boot-mark">ATELIER</span>
+      </div>
+
+      <div class="help" id="help" hidden>
+        <ul>
+          <li><kbd>F</kbd> Fullscreen</li>
+          <li><kbd>Space</kbd> Next artwork</li>
+          <li><kbd>←</kbd> <kbd>→</kbd> Previous / next</li>
+          <li><kbd>T</kbd> Time-of-day simulation</li>
+          <li><kbd>W</kbd> Weather simulation</li>
+          <li><kbd>C</kbd> °C / °F</li>
+          <li><kbd>S</kbd> Seconds</li>
+          <li><kbd>M</kbd> Matte frame</li>
+          <li><kbd>?</kbd> This legend</li>
+        </ul>
+      </div>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
